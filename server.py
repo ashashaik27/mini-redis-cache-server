@@ -116,6 +116,10 @@ class CacheServer:
 
         if self._server_socket is not None:
             try:
+                self._server_socket.shutdown(socket.SHUT_RDWR)
+            except OSError:
+                pass
+            try:
                 self._server_socket.close()
             except OSError:
                 pass

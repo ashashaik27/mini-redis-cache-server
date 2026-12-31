@@ -199,7 +199,7 @@ Run the full `unittest` suite (unit, integration, concurrency, and persistence t
 python -m unittest discover -s tests -v
 ```
 
-*(Latest verified run: **40 tests passed** in `0.725s`.)*
+*(Latest verified run: **40 passed**, **0 failed**, **0 errors** in `0.692s`.)*
 
 ---
 
@@ -228,18 +228,18 @@ Example:
 python load_test.py --host 127.0.0.1 --port 6380 --clients 10 --requests 200
 ```
 
-### Actual Load Test Result (Single Test Run)
+### Actual Load Test Result (Single Benchmark Run)
 
-> **Note:** These numbers are measured from **one test run** on the development machine (Windows, Python 3.12.3, local loopback `127.0.0.1:6380`, `--save-interval 60`). They are **not** guaranteed performance on other hardware, networks, or workloads.
+> **Note:** These numbers are from **one benchmark run on my local Windows machine using Python 3.12.3 and localhost**. They are **not** guaranteed or universal performance and will vary across hardware, operating systems, network conditions, and workloads.
 
 | Metric | Measured Value |
 | :--- | :--- |
 | Concurrent clients | `10` |
-| Requests per client | `200` |
-| Total completed requests | `2,000` |
+| Requests per client | `10,000` |
+| Total completed requests | `100,000` |
 | Failed requests | `0` |
-| Total elapsed time | `0.0622 s` |
-| Requests per second | `32,172.81 RPS` |
+| Total elapsed time | `2.0169 s` |
+| Throughput | `49,582.10 RPS` |
 
 ---
 

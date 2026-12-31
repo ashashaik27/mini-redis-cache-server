@@ -287,9 +287,9 @@ Each thread waits for one newline-terminated response per command. `EXIT` is sen
 
 Using `time.perf_counter()` ensures accurate monotonic timing unaffected by system clock adjustments.
 
-In one recorded run (`10` clients, `200` requests/client):
-- `2000` completed, `0` failed, `0.0622 s` elapsed → `2000 / 0.0622 ≈ 32,172.81 RPS`.
-- Note: RPS depends heavily on CPU, OS socket latency, client count, payload size, and whether disk saves run during the window.
+In one benchmark run on my local Windows machine using Python 3.12.3 and localhost (`10` clients, `10,000` requests/client):
+- `100,000` completed, `0` failed, `2.0169 s` elapsed → `100,000 / 2.0169 ≈ 49,582.10 RPS`.
+- Note: These numbers are from a single local run, not guaranteed performance. RPS depends heavily on CPU, OS socket latency, client count, payload size, and whether disk saves run during the window.
 
 ---
 
