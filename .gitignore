@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Runtime persistence data
+cache_data.json
+
+# Temporary and backup files
+*.tmp
+.cache_*.tmp
+*.swp
+*.swo
+*~
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
